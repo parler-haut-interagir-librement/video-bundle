@@ -6,6 +6,17 @@ All notable changes to `phil/video-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.5-alpha - 2026-12-11
+
+### Security
+
+- Requires Symfony UX 3.9 (`symfony/ux-twig-component`), for its hardening of the requests the components answer;
+  earlier versions are no longer accepted.
+
+### Changed
+
+- Accepts `phil/safe-http` 0.4, the minor version its main branch opens, as well as 0.3.
+
 ## 0.1.4-alpha - 2026-12-08
 
 ### Changed

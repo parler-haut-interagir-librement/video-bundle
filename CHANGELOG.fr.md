@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c6eb5160101ce61c412cddd2560a09a1606cab3f37190ff0ce38fe71f6436bc5 -->
+<!-- phil-dev source-sha256=4e57350b4fc6667c422f3e04cdbc3c7cc4e1731614c291a34763392194a18dc5 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,18 @@ Tous les changements notables de `phil/video-bundle` sont consignés dans ce fic
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.5-alpha - 2026-12-11
 
-La prochaine version est la 0.1.4-alpha.
+### Sécurité
+
+- Exige Symfony UX 3.9 (`symfony/ux-twig-component`), pour son durcissement des requêtes auxquelles les composants
+  répondent ; les versions antérieures ne sont plus acceptées.
+
+### Modifié
+
+- Accepte `phil/safe-http` 0.4, la version mineure qu'ouvre sa branche principale, en plus de la 0.3.
+
+## 0.1.4-alpha - 2026-12-08
 
 ### Modifié
 
