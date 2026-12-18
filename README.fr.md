@@ -1,5 +1,7 @@
-<!-- phil-dev source-sha256=16985b0d8a6fe37bd70b0f268b4b4cc0a7090a011bcd093ec1c89fc24175923a -->
+<!-- phil-dev source-sha256=56ab3e80711f8e6a9ca2b33ebc8cb661dc7d5e3c18dbc89f1456802e181fa1b0 -->
 # phil/video-bundle
+
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/video-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/video-bundle)
 
 **Les vidéos dans Symfony : fichiers hébergés ou flux HLS joués par l'élément vidéo du navigateur, YouTube et Vimeo
 derrière une façade qui ne charge rien avant que le spectateur le demande, sous-titres WebVTT, chapitres et transcription
@@ -67,8 +69,9 @@ $trailer = LinkedVideo::fromUrl('trailer', 'The trailer', 'https://www.youtube.c
 
 ## Prérequis
 
-PHP 8.5 ou une version plus récente ; Symfony 8.2 ou une version plus récente ; Symfony UX Twig Component 3.7 ou une
-version plus récente, et les recettes Video, Image et Button du kit avec le bundle de phil/ux-kit, pour le lecteur.
+PHP 8.5 ou une version plus récente ; Symfony 8.2.2 ou une version plus récente ; Symfony UX Twig Component 3.7 ou une
+version plus récente, et les recettes Video, Image et Button du kit avec le bundle de phil/ux-kit-bundle, pour le
+lecteur.
 
 ## Contribuer
 

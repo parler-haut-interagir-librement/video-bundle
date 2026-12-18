@@ -23,7 +23,7 @@
         "php": ">=8.5",
         "phil/safe-http": "^0.5.1@dev",
         "phil/timed-text": "^0.1.2@dev",
-        "phil/url": "^0.2@dev",
+        "phil/url": "^0.2@dev || ^0.3@dev",
         "psr/cache": "^3.0",
         "psr/event-dispatcher": "^1.0",
         "symfony/config": "^8.2",
@@ -32,7 +32,7 @@
         "symfony/service-contracts": "^3.8"
     },
     "require-dev": {
-        "phil/ux-kit": ">=0.5.0-alpha <1.0",
+        "phil/ux-kit-bundle": ">=0.5.0-alpha <1.0",
         "phpunit/phpunit": "^13.4",
         "psr/log": "^3.0",
         "symfony/cache": "^8.2.2",
@@ -43,13 +43,16 @@
         "symfony/routing": "^8.2.2",
         "symfony/translation": "^8.2",
         "symfony/twig-bundle": "^8.2",
-        "symfony/ux-twig-component": "^3.9",
+        "symfony/ux-twig-component": "^3.9.1",
         "twig/extra-bundle": "^3.31",
         "twig/html-extra": "^3.31.1",
         "twig/twig": "^3.31.1"
     },
+    "conflict": {
+        "symfony/routing": "<8.2.2"
+    },
     "suggest": {
-        "phil/ux-kit": "For the recipes Video and Button, and image_origin(), which the player draws with",
+        "phil/ux-kit-bundle": "For the recipes Video and Button, and image_origin(), which the player draws with",
         "symfony/routing": "For the route of the viewings, @PhilVideoBundle/config/routes.php",
         "symfony/ux-twig-component": "For the player component"
     },

@@ -1,5 +1,7 @@
 # phil/video-bundle
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/parler-haut-interagir-librement/video-bundle/badge)](https://scorecard.dev/viewer/?uri=github.com/parler-haut-interagir-librement/video-bundle)
+
 **Videos in Symfony: hosted files or an HLS stream played by the browser's video element, YouTube and Vimeo behind a
 facade that loads nothing before the viewer asks, WebVTT captions, chapters and a transcript beside the video, and the
 share watched and an aggregate heat map counted only with consent.**
@@ -64,8 +66,8 @@ $trailer = LinkedVideo::fromUrl('trailer', 'The trailer', 'https://www.youtube.c
 
 ## Requirements
 
-PHP 8.5 or later; Symfony 8.2 or later; Symfony UX Twig Component 3.7 or later, and the recipes Video, Image and Button
-of the kit with the bundle of phil/ux-kit, for the player.
+PHP 8.5 or later; Symfony 8.2.2 or later; Symfony UX Twig Component 3.7 or later, and the recipes Video, Image and
+Button of the kit with the bundle of phil/ux-kit-bundle, for the player.
 
 ## Contributing
 
