@@ -46,10 +46,11 @@
         "symfony/ux-twig-component": "^3.9.1",
         "twig/extra-bundle": "^3.31",
         "twig/html-extra": "^3.31.1",
-        "twig/twig": "^3.31.1"
+        "twig/twig": "^3.32.1"
     },
     "conflict": {
-        "symfony/routing": "<8.2.2"
+        "symfony/routing": "<8.2.2",
+        "twig/twig": "<3.32.1"
     },
     "suggest": {
         "phil/ux-kit-bundle": "For the recipes Video and Button, and image_origin(), which the player draws with",
@@ -70,7 +71,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }

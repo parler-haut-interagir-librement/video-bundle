@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=75597be8cd49dfcd967ef8684f46eaf78a41b255ef4f971d4c635255cd25d2fc -->
+<!-- phil-dev source-sha256=16f87251be5b205efc46ba92b489883e8a0399db2ddc0b46b485c42e96b61c61 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/video-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-22
+
+### Retiré
+
+- Le kit Shadcn n'est plus proposé pour les recettes du lecteur : `phil/ux-kit-shadcn` est abandonné, et le lecteur se
+  dessine avec `phil/ux-kit-bundle` seul.
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.1.7-alpha - 2026-12-18
 
