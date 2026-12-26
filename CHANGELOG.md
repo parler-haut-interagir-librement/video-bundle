@@ -6,6 +6,17 @@ All notable changes to `phil/video-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.1-alpha - 2026-12-26
+
+### Changed
+
+- Accepts `phil/safe-http` 0.6, the minor version its main branch opens, as well as 0.5.1.
+
+### Security
+
+- Requires `phil/timed-text` 0.1.4-alpha, its latest security release, at least; earlier versions are no longer
+  accepted.
+
 ## 0.2.0-alpha - 2026-12-22
 
 ### Removed

@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=16f87251be5b205efc46ba92b489883e8a0399db2ddc0b46b485c42e96b61c61 -->
+<!-- phil-dev source-sha256=452d6b3f70195fc8a2ab85e8d168c759f6220403604f4bcb52849bd111003172 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/video-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2026-12-26
+
+### Modifié
+
+- Accepte `phil/safe-http` 0.6, la version mineure qu'ouvre sa branche principale, ainsi que 0.5.1.
+
+### Sécurité
+
+- Exige au moins `phil/timed-text` 0.1.4-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.2.0-alpha - 2026-12-22
 
